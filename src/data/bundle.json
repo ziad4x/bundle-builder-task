@@ -1,0 +1,305 @@
+{
+  "categories": [
+    { "id": "cameras",    "step": 1, "title": "Choose your cameras",    "icon": "Camera" },
+    { "id": "plans",      "step": 2, "title": "Choose your plan",       "icon": "ShieldCheck" },
+    { "id": "sensors",    "step": 3, "title": "Choose your sensors",    "icon": "Radio" },
+    { "id": "protection", "step": 4, "title": "Add extra protection",   "icon": "PlusCircle" }
+  ],
+  "products": [
+    {
+      "id": "wyze-cam-v4",
+      "name": "Wyze Cam v4",
+      "description": "The clearest Wyze Cam ever made. 2K QHD resolution, color night vision, and a built-in spotlight.",
+      "category": "cameras",
+      "image": "/images/7377c4c026acb3c476e41ccec1e0376490ee2cb9.png",
+      "price": 27.98,
+      "compareAtPrice": 35.98,
+      "badge": "Save 22%",
+      "savePct": 22,
+      "learnMoreUrl": "#",
+      "features": [
+        "2K QHD color video, day and night",
+        "Built-in spotlight for color night vision",
+        "Two-way audio with noise cancellation",
+        "AI-powered motion and person detection",
+        "Works with Alexa, Google Assistant, and IFTTT"
+      ],
+      "specs": {
+        "Resolution": "2K QHD (2560×1440)",
+        "Field of View": "130° diagonal",
+        "Power Source": "Plug-in (USB-A to Micro-USB)",
+        "Connectivity": "2.4GHz / 5GHz Wi-Fi",
+        "Dimensions": "2.0\" × 2.0\" × 3.1\""
+      },
+      "variants": [
+        { "id": "white", "name": "White", "colorCode": "#F3F4F6", "image": "/images/7377c4c026acb3c476e41ccec1e0376490ee2cb9.png" },
+        { "id": "black", "name": "Black", "colorCode": "#1F2937", "image": "/images/wyze_cam_v4.png" }
+      ]
+    },
+    {
+      "id": "wyze-cam-pan-v3",
+      "name": "Wyze Cam Pan v3",
+      "description": "360° pan and 180° tilt. Tracks moving subjects automatically with color night vision.",
+      "category": "cameras",
+      "image": "/images/indoor_camera.png",
+      "price": 4.98,
+      "compareAtPrice": 5.99,
+      "badge": "Save 15%",
+      "savePct": 15,
+      "learnMoreUrl": "#",
+      "features": [
+        "360° pan and 180° tilt motorized coverage",
+        "Color night vision with built-in spotlight",
+        "Motion tracking follows subjects automatically",
+        "1080p Full HD indoor/outdoor streaming",
+        "Weather-resistant rated for outdoor use"
+      ],
+      "specs": {
+        "Resolution": "1080p Full HD",
+        "Pan Range": "360° horizontal, 180° vertical",
+        "Power Source": "Plug-in (USB-A to Micro-USB)",
+        "Connectivity": "2.4GHz Wi-Fi",
+        "Dimensions": "3.7\" × 3.7\" × 4.7\""
+      },
+      "variants": [
+        { "id": "white", "name": "White", "colorCode": "#F3F4F6", "image": "/images/indoor_camera.png" },
+        { "id": "black", "name": "Black", "colorCode": "#1F2937", "image": "/images/6e1650a4902c8e51d612c6363434bb36c8d74688.png" }
+      ]
+    },
+    {
+      "id": "wyze-cam-floodlight-v2",
+      "name": "Wyze Cam Floodlight v2",
+      "description": "2K floodlight camera with a 180° wide-angle view. Massive brightness and AI detection.",
+      "category": "cameras",
+      "image": "/images/96d92fa4f08e0bdd9fa6fd7b1e59231ec3d3d38b.png",
+      "price": 69.98,
+      "compareAtPrice": 89.98,
+      "badge": "Save 22%",
+      "savePct": 22,
+      "learnMoreUrl": "#",
+      "features": [
+        "3000 lumen dual LED floodlights",
+        "2K QHD camera with 180° field of view",
+        "Color night vision without IR glow",
+        "AI-powered person and vehicle detection",
+        "Compatible with most standard junction boxes"
+      ],
+      "specs": {
+        "Resolution": "2K QHD",
+        "Brightness": "3000 lumens",
+        "Field of View": "180° diagonal",
+        "Power Source": "Hardwired (120V AC)",
+        "Weather Rating": "IP65"
+      },
+      "variants": [
+        { "id": "white", "name": "White", "colorCode": "#F3F4F6", "image": "/images/96d92fa4f08e0bdd9fa6fd7b1e59231ec3d3d38b.png" },
+        { "id": "black", "name": "Black", "colorCode": "#1F2937", "image": "/images/7d83d6ff32c0ddf80e1096fa37910875072ca87a.png" }
+      ]
+    },
+    {
+      "id": "wyze-duo-cam-doorbell",
+      "name": "Wyze Duo Cam Doorbell",
+      "description": "Two cameras. Two views. Double the porch protection with dual HD lenses.",
+      "category": "cameras",
+      "image": "/images/doorbell_camera.png",
+      "price": 64.98,
+      "compareAtPrice": null,
+      "badge": null,
+      "savePct": 0,
+      "learnMoreUrl": "#",
+      "features": [
+        "Dual camera lenses for top and bottom view",
+        "2K QHD full door and porch coverage",
+        "Built-in chime and two-way audio",
+        "AI person and package detection",
+        "Hardwired or battery powered options"
+      ],
+      "specs": {
+        "Resolution": "2K QHD (dual lens)",
+        "Field of View": "150° × 150° (each lens)",
+        "Power Source": "Hardwired or rechargeable battery",
+        "Connectivity": "2.4GHz / 5GHz Wi-Fi"
+      },
+      "variants": [
+        { "id": "silver", "name": "Silver", "colorCode": "#C0C0C0", "image": "/images/doorbell_camera.png" },
+        { "id": "black",  "name": "Black",  "colorCode": "#1F2937", "image": "/images/0d7c4e5400ad8bef25d0ac786f415794250cefd5.png" }
+      ]
+    },
+    {
+      "id": "wyze-battery-cam-pro",
+      "name": "Wyze Battery Cam Pro",
+      "description": "Protect anywhere. See everything in 2.5K HDR. No power outlet or electrician needed.",
+      "category": "cameras",
+      "image": "/images/25ced552047f1e871354f9620f3a60c5948b3b1a.png",
+      "price": 89.98,
+      "compareAtPrice": null,
+      "badge": null,
+      "savePct": 0,
+      "learnMoreUrl": "#",
+      "features": [
+        "2.5K HDR video with color night vision",
+        "6-month battery life with normal use",
+        "Local storage with microSD card slot",
+        "IP67 waterproof and dust-proof rating",
+        "Works completely wire-free"
+      ],
+      "specs": {
+        "Resolution": "2.5K QHD HDR",
+        "Battery Life": "Up to 6 months",
+        "Field of View": "130° diagonal",
+        "Weather Rating": "IP67"
+      },
+      "variants": [
+        { "id": "white", "name": "White", "colorCode": "#F3F4F6", "image": "/images/25ced552047f1e871354f9620f3a60c5948b3b1a.png" },
+        { "id": "black", "name": "Black", "colorCode": "#1F2937", "image": "/images/5a86d03ace4842214c1d63d582b0c618fc4bdedf.png" }
+      ]
+    },
+    {
+      "id": "cam-unlimited",
+      "name": "Cam Unlimited",
+      "description": "Unlimited cameras on one plan. 14-day cloud storage, AI detection events, and remote access.",
+      "category": "plans",
+      "image": "/images/badge.png",
+      "price": 9.99,
+      "compareAtPrice": 12.99,
+      "badge": "Best Value",
+      "savePct": 0,
+      "learnMoreUrl": "#",
+      "features": [
+        "Unlimited cameras included in one plan",
+        "14-day cloud video storage history",
+        "AI-powered person, package, and vehicle detection",
+        "Download and share recorded clips",
+        "No contract — cancel anytime"
+      ],
+      "specs": {
+        "Cameras": "Unlimited",
+        "Storage": "14-day cloud history",
+        "Contract": "None — month to month",
+        "Billing": "Billed monthly"
+      }
+    },
+    {
+      "id": "wyze-sense-motion-sensor",
+      "name": "Wyze Sense Motion Sensor",
+      "description": "Detects motion in your home and triggers instant smart alerts. Compact and battery-powered.",
+      "category": "sensors",
+      "image": "/images/motion_sensor.png",
+      "price": 9.98,
+      "compareAtPrice": 12.98,
+      "badge": null,
+      "savePct": 0,
+      "learnMoreUrl": "#",
+      "features": [
+        "Detects motion within a 26-foot range",
+        "Works with Wyze Hub for automations",
+        "Peel-and-stick easy installation",
+        "1-year battery life",
+        "Triggers lights, cameras, and smart locks"
+      ],
+      "specs": {
+        "Detection Range": "26 feet",
+        "Field of View": "120°",
+        "Battery": "CR2477 lithium",
+        "Battery Life": "~1 year",
+        "Dimensions": "1.8\" × 1.8\" × 0.7\""
+      }
+    },
+    {
+      "id": "wyze-sense-hub",
+      "name": "Wyze Sense Hub",
+      "description": "The brain of your Wyze security system. Required for sensors, alarm siren, and professional monitoring.",
+      "category": "sensors",
+      "image": "/images/entry_sensor.png",
+      "price": 0,
+      "compareAtPrice": 20.12,
+      "badge": "Required",
+      "savePct": 0,
+      "learnMoreUrl": "#",
+      "isRequired": true,
+      "features": [
+        "Central hub for all Wyze Sense sensors",
+        "Built-in 105dB alarm siren",
+        "Cellular backup connectivity",
+        "Supports up to 100 sensors",
+        "Required for professional monitoring plans"
+      ],
+      "specs": {
+        "Connectivity": "Wi-Fi + Ethernet",
+        "Backup": "LTE cellular",
+        "Siren": "105dB built-in",
+        "Power": "DC adapter (included)"
+      }
+    },
+    {
+      "id": "wyze-microsd",
+      "name": "Wyze MicroSD Card [256GB]",
+      "description": "Store weeks of continuous recording locally. 256GB high-endurance card for Wyze cameras.",
+      "category": "protection",
+      "image": "/images/keypad.png",
+      "price": 20.98,
+      "compareAtPrice": null,
+      "badge": null,
+      "savePct": 0,
+      "learnMoreUrl": "#",
+      "features": [
+        "256GB high-endurance microSD",
+        "Optimized for continuous 24/7 recording",
+        "Compatible with all Wyze cameras with microSD slot",
+        "U3 speed rating for 4K video recording",
+        "Up to 3× longer life than standard cards"
+      ],
+      "specs": {
+        "Capacity": "256GB",
+        "Speed Class": "U3 / Class 10",
+        "Write Speed": "Up to 40 MB/s",
+        "Read Speed": "Up to 95 MB/s"
+      }
+    },
+    {
+      "id": "fast-shipping",
+      "name": "Fast Shipping",
+      "description": "Priority 2-day shipping to get your security system set up as quickly as possible.",
+      "category": "protection",
+      "image": "/images/yard_sign.png",
+      "price": 5.99,
+      "compareAtPrice": null,
+      "badge": "Upgrade",
+      "savePct": 0,
+      "learnMoreUrl": "#",
+      "features": [
+        "2-day priority delivery",
+        "Full tracking from warehouse to door",
+        "Guaranteed before-noon delivery option",
+        "Insured against loss or damage"
+      ],
+      "specs": {
+        "Delivery": "2 business days",
+        "Tracking": "Full real-time tracking",
+        "Insurance": "Included"
+      }
+    }
+  ],
+  "pricing": {
+    "shippingCost": 5.99,
+    "freeShippingThreshold": 150.00,
+    "financingRate": 12
+  },
+  "defaultSelections": {
+    "quantities": {
+      "wyze-cam-v4":              { "white": 1 },
+      "wyze-cam-pan-v3":          { "white": 2 },
+      "cam-unlimited":            { "default": 1 },
+      "wyze-sense-motion-sensor": { "default": 2 },
+      "wyze-sense-hub":           { "default": 1 },
+      "wyze-microsd":             { "default": 2 }
+    },
+    "selectedVariant": {
+      "wyze-cam-v4":            "white",
+      "wyze-cam-pan-v3":        "white",
+      "wyze-cam-floodlight-v2": "white",
+      "wyze-duo-cam-doorbell":  "silver",
+      "wyze-battery-cam-pro":   "white"
+    }
+  }
+}
